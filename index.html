@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leonardo Gamboa | Portfolio</title>
+    <meta name="description" content="Leonardo Gamboa — CS student. Projects, skills, and contact." />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- ambient background layers -->
+    <div class="bg">
+        <div class="bg__grid"></div>
+        <div class="bg__blob bg__blob--1"></div>
+        <div class="bg__blob bg__blob--2"></div>
+        <div class="bg__blob bg__blob--3"></div>
+        <div class="noise"></div>
+    </div>
+
+    <!-- cursor glow -->
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <header class="nav">
+        <a class="brand" href="#top" aria-label="Go to top">
+            <span class="brand__mark">LG</span>
+            <span class="brand__text">Leonardo Gamboa</span>
+        </a>
+
+        <nav class="nav__links" aria-label="Primary">
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav__actions">
+            <button class="btn btn--ghost" id="themeBtn" type="button" title="Toggle theme">
+                <span class="btn__icon">☾</span>
+                <span class="btn__label">Theme</span>
+            </button>
+            <a class="btn btn--solid" href="#contact">
+                <span class="btn__icon">✦</span>
+                <span class="btn__label">Hire Me</span>
+            </a>
+        </div>
+    </header>
+
+    <main id="top" class="wrap">
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero__left">
+                <div class="pill">
+                    <span class="dot"></span>
+                    CS Student @ Cal Poly Pomona • Backend/IT Focus
+                </div>
+
+                <h1 class="hero__title">
+                    I build <span class="gradient-text">real-world apps</span> and
+                    <span class="glitch" data-text="systems">systems</span> that work.
+                </h1>
+
+                <p class="hero__subtitle">
+                    I’m Leonardo — Computer Science student (GPA 3.79) with hands-on tech support experience,
+                    full-stack projects, and a love for clean backend + practical infrastructure.
+                </p>
+
+                <div class="hero__cta">
+                    <a class="btn btn--solid" href="#projects">
+                        <span class="btn__icon">⚡</span>
+                        <span class="btn__label">See Projects</span>
+                    </a>
+                    <button class="btn btn--ghost" id="copyEmailBtn" type="button">
+                        <span class="btn__icon">⎘</span>
+                        <span class="btn__label">Copy Email</span>
+                    </button>
+                </div>
+
+                <div class="hero__meta">
+                    <div class="stat">
+                        <div class="stat__num">3.79</div>
+                        <div class="stat__label">GPA</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat__num">1000+</div>
+                        <div class="stat__label">Devices Supported</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat__num">Full-Stack</div>
+                        <div class="stat__label">Project Experience</div>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="hero__right">
+                <div class="card card--terminal">
+                    <div class="card__top">
+                        <div class="traffic">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="card__title">now-playing: portfolio</div>
+                    </div>
+                    <pre class="terminal" id="terminal">
+$ whoami
+leonardo_gamboa
+
+$ skills --top
+node, express, mongodb, linux, git, windows support
+
+$ projects --featured
+movie-explorer
+raspberry-pi-homelab
+
+$ status
+open_to_internships: true
+          </pre>
+                    <div class="scanline" aria-hidden="true"></div>
+                </div>
+
+                <div class="card card--badge">
+                    <div class="badge">
+                        <div class="badge__ring"></div>
+                        <div class="badge__core">
+                            <div class="badge__big">LG</div>
+                            <div class="badge__small">build • ship • learn</div>
+                        </div>
+                    </div>
+                    <p class="muted">
+                        Looking for IT support / backend / SWE internships & student roles.
+                    </p>
+                </div>
+            </aside>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <div class="section__head">
+                <h2>Projects</h2>
+                <!-- <p class="muted">Real builds — not just tutorials.</p> -->
+            </div>
+
+            <div class="grid">
+                <article class="card card--project tilt" data-tilt>
+                    <div class="card__glow"></div>
+                    <h3>Movie Explorer</h3>
+                    <p>
+                        Full-stack movie discovery app with accounts, favorites, and reviews.
+                        Node.js + Express + MongoDB backend.
+                    </p>
+                    <div class="tags">
+                        <span>Node.js</span><span>Express</span><span>MongoDB</span><span>REST</span>
+                    </div>
+                    <div class="card__actions">
+                        <a class="link" href="https://github.com/leogamboalg-cmd/movie-explorer-app"
+                            target="_blank">GitHub ↗</a>
+                        <a class="link" href="https://leogamboalg-cmd.github.io/movie-explorer-app/login.html"
+                            target="_blank">Live ↗</a>
+                    </div>
+                </article>
+
+                <article class="card card--project tilt" data-tilt>
+                    <div class="card__glow"></div>
+                    <h3>Raspberry Pi Home Lab</h3>
+                    <p>
+                        Linux server for hosting, automation, and learning infrastructure:
+                        SSH, services, cron/systemd, networking.
+                    </p>
+                    <div class="tags">
+                        <span>Linux</span><span>SSH</span><span>Automation</span><span>Networking</span>
+                    </div>
+
+                </article>
+
+                <article class="card card--project tilt" data-tilt>
+                    <div class="card__glow"></div>
+                    <h3>Canvas Assignment Notifier</h3>
+                    <p>
+                        Script-based notifications for upcoming due dates using ICS feeds,
+                        scheduling, and messaging integrations.
+                    </p>
+                    <div class="tags">
+                        <span>Python</span><span>Cron</span><span>APIs</span><span>Automation</span>
+                    </div>
+                    <div class="card__actions">
+                        <a class="link" href="https://github.com/leogamboalg-cmd/canvas-daily-tracker"
+                            target="_blank">Repo ↗</a>
+                        <a class="link" href="#contact">Ask me ↘</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section">
+            <div class="section__head">
+                <h2>Skills</h2>
+                <!-- <p class="muted">Stuff I actually use.</p> -->
+            </div>
+
+            <div class="skills">
+                <div class="card">
+                    <h3>Languages</h3>
+                    <ul class="list">
+                        <li>JavaScript</li>
+                        <li>Java</li>
+                        <li>C</li>
+                        <li>HTML/CSS</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Backend & Data</h3>
+                    <ul class="list">
+                        <li>Node.js, Express</li>
+                        <li>MongoDB</li>
+                        <li>REST APIs</li>
+                        <li>Auth basics (JWT, sessions)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Systems</h3>
+                    <ul class="list">
+                        <li>Linux</li>
+                        <li>Windows troubleshooting</li>
+                        <li>Networking basics</li>
+                        <li>Git/GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="section">
+            <div class="section__head">
+                <h2>Experience</h2>
+                <p class="muted">Hands-on support and real environments.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline__item card">
+                    <div class="timeline__top">
+                        <h3>Tech Support Assistant</h3>
+                        <span class="pill pill--small">Summer 2025</span>
+                    </div>
+                    <p>
+                        Provided on-site IT support for staff and classrooms, troubleshooting hardware/software
+                        issues and setting up AV + network equipment. Helped provision and prepare 1,000+ devices.
+                    </p>
+                </div>
+
+                <div class="timeline__item card">
+                    <div class="timeline__top">
+                        <h3>Cal Poly Pomona — CS Student</h3>
+                        <span class="pill pill--small">2024–2028</span>
+                    </div>
+                    <p>
+                        Focused on data structures, systems programming, and building practical projects that
+                        prove skills beyond coursework.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section">
+            <div class="section__head">
+                <h2>Contact</h2>
+                <p class="muted">Let’s talk. I reply fast.</p>
+            </div>
+
+            <div class="contact">
+                <div class="card">
+                    <h3>Reach me</h3>
+                    <p class="muted">Email is best. LinkedIn works too.</p>
+
+                    <div class="contact__row">
+                        <span class="contact__label">Email</span>
+                        <span class="contact__value" id="emailText">leogamboalg06@gmail.com</span>
+                        <button class="btn btn--ghost btn--tiny" id="copyEmailBtn2" type="button">Copy</button>
+                    </div>
+
+                    <div class="contact__row">
+                        <span class="contact__label">LinkedIn</span>
+                        <a class="contact__value link" href="https://www.linkedin.com/in/leonardo-gamboa-053836120"
+                            target="_blank" rel="noreferrer">LinkedIn ↗</a>
+                    </div>
+
+                    <div class="contact__row">
+                        <span class="contact__label">GitHub</span>
+                        <a class="contact__value link" href="https://github.com/leogamboalg-cmd" target="_blank"
+                            rel="noreferrer">GitHub↗</a>
+                    </div>
+                </div>
+
+                <form class="card form" onsubmit="return false;">
+                    <h3>Quick message</h3>
+                    <p class="muted">This doesn’t send email (no backend). It just copies a draft.</p>
+
+                    <label class="field">
+                        <span>Name</span>
+                        <input id="msgName" placeholder="Your name" />
+                    </label>
+
+                    <label class="field">
+                        <span>Message</span>
+                        <textarea id="msgBody" rows="5" placeholder="What’s up?"></textarea>
+                    </label>
+
+                    <button class="btn btn--solid" id="copyDraftBtn" type="button">
+                        <span class="btn__icon">✉</span>
+                        <span class="btn__label">Copy Email Draft</span>
+                    </button>
+
+                    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="muted">© <span id="year"></span> Leonardo Gamboa • Built with HTML/CSS/JS</div>
+            <a class="link" href="#top">Back to top ↑</a>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
