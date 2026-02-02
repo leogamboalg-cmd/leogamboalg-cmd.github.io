@@ -67,15 +67,6 @@ Best,
     toast(ok ? "Email draft copied ✅" : "Couldn’t copy 😭");
 });
 
-// ===== Theme toggle (dark <-> slightly brighter) =====
-let bright = false;
-$("#themeBtn")?.addEventListener("click", () => {
-    bright = !bright;
-    document.documentElement.style.setProperty("--bg", bright ? "#05060e" : "#070812");
-    document.documentElement.style.setProperty("--card", bright ? "rgba(255,255,255,.08)" : "rgba(255,255,255,.06)");
-    document.documentElement.style.setProperty("--card2", bright ? "rgba(255,255,255,.12)" : "rgba(255,255,255,.09)");
-    $("#themeBtn .btn__icon").textContent = bright ? "☀" : "☾";
-});
 
 // ===== Tilt effect for project cards =====
 function clamp(n, min, max) { return Math.max(min, Math.min(max, n)); }
